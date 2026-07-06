@@ -1,0 +1,4 @@
+interface:
+  display_name: "MoonBit Core Engineering"
+  short_description: "Grounded MoonBit language and core package guidance"
+  default_prompt: "Use $moonbit-core-engineering to work on MoonBit code, docs, or core packages with repo-grounded guidance."
